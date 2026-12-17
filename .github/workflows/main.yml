@@ -25,7 +25,6 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build Debug APK
-        working-directory: ./IslandForPOCOM4
         run: gradle assembleDebug --stacktrace
 
       - name: Upload APK
