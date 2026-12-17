@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#0B0C10</color>
+    <color name="bg_surface">#15171E</color>
+    <color name="bg_surface_elevated">#1E212B</color>
+    <color name="stroke_subtle">#2A2E3B</color>
+
+    <color name="text_primary">#F5F6FA</color>
+    <color name="text_secondary">#9FA6B8</color>
+
+    <color name="accent_primary">#3B82F6</color>
+    <color name="accent_primary_dark">#2563EB</color>
+    <color name="status_ok">#22C55E</color>
+    <color name="status_warn">#F59E0B</color>
+    <color name="status_bad">#EF4444</color>
+
+    <color name="island_black">#000000</color>
+    <color name="island_stroke">#222228</color>
+</resources>

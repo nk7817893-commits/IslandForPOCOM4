@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dynamic Island</string>
+    <string name="accessibility_service_label">Dynamic Island Overlay</string>
+    <string name="accessibility_service_description">Displays the Dynamic Island capsule around your front camera for notifications, music, and calls. Does not read screen content and works 100% offline.</string>
+    <string name="notification_service_label">Dynamic Island Listener</string>
+
+    <string name="btn_test_popup">Test Popup (6s)</string>
+    <string name="toast_enable_accessibility">Please enable Dynamic Island Overlay in Accessibility Settings</string>
+    <string name="toast_notification_channel_name">Dynamic Island Service</string>
+    <string name="notif_foreground_title">Dynamic Island Active</string>
+    <string name="notif_foreground_text">Listening offline for notifications, calls &amp; music</string>
+
+    <string name="section_status_setup">Permissions &amp; Anti-Kill Setup</string>
+    <string name="section_layout">Island Position &amp; Size</string>
+    <string name="section_behavior">Notification Behavior</string>
+    <string name="section_apps">App Filtering</string>
+
+    <string name="btn_accessibility">Accessibility Service</string>
+    <string name="btn_notification_access">Notification Access</string>
+    <string name="btn_battery_optimization">Ignore Battery Optimization</string>
+    <string name="btn_miui_autostart">MIUI / HyperOS Autostart</string>
+    <string name="btn_allowed_apps">Manage Allowed Apps</string>
+    <string name="btn_reset_layout">Reset Defaults</string>
+
+    <string name="status_enabled">Enabled</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_not_granted">Not Granted</string>
+    <string name="status_unrestricted">Unrestricted</string>
+    <string name="status_optimized">Optimized</string>
+
+    <string name="label_x_offset">X Offset</string>
+    <string name="label_y_offset">Y Offset</string>
+    <string name="label_width">Width</string>
+    <string name="label_height">Height</string>
+    <string name="label_duration">Notification Duration</string>
+    <string name="switch_keep_until_swiped">Keep notification until swiped up</string>
+    <string name="hint_layout_preview">Adjust sliders for live updates when visible, or tap Test Popup above.</string>
+
+    <string name="title_allowed_apps">Allowed Apps</string>
+    <string name="hint_search_apps">Search installed apps…</string>
+    <string name="btn_enable_all">Enable All</string>
+    <string name="btn_disable_all">Disable All</string>
+    <string name="loading_apps">Loading installed apps…</string>
+
+    <string name="test_popup_title">Dynamic Island Ready</string>
+    <string name="test_popup_subtitle">Swipe up to dismiss • Tap to open app</string>
+    <string name="call_badge">CALL</string>
+    <string name="music_badge">PLAYING</string>
+    <string name="toast_autostart_fallback">Opened App Info — enable Autostart &amp; set Battery to No Restrictions</string>
+</resources>
